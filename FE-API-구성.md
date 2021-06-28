@@ -8,18 +8,18 @@
 
 ---
 
-### 이슈 리스트 조회 💥`수정일: 2021-06-22(화), assignees, label 부분 변경됨.`💥
-#### 📣 GET /api/web/issues?status=''&milestone=''&writer=''&created=``
+## 이슈 리스트 조회 💥`수정일: 2021-06-22(화), assignees, label 부분 변경됨.`💥
+### 📣 GET /api/web/issues?status=''&milestone=''&writer=''&created=``
 
-> 🖨 쿼리 스트링 (이슈 검색 필터링 조건), 💥 조건은 꼭 기입하지 않아도 됩니다.💥
+ 🖨 쿼리 스트링 (이슈 검색 필터링 조건), 💥 조건은 꼭 기입하지 않아도 됩니다.💥  
+status: 이슈 상태(open, close, all) ✨ 조건이 없을 경우 기본 값은 `all` 입니다. ✨  
+milestone: 마일스톤 아이디, 닉네임? (정해야 함)  
+writer: 작성자 아이디, 닉네임?  
+created: 이슈 작성일
 
-> status: 이슈 상태(open, close, all) ✨ 조건이 없을 경우 기본 값은 `all` 입니다. ✨
-
-> milestone: 마일스톤 아이디, 닉네임? (정해야 함)
-
-> writer: 작성자 아이디, 닉네임?
-
-> created: 이슈 작성일
+<details>
+<summary>Json 예시</summary>
+<div markdown="1">
 
 ```json
 {
@@ -149,9 +149,15 @@
     ]
 }
 ```
+</div>
+</details>
 
-# 특정 이슈 조회
-# GET api/web/issues/{issueId}
+
+## 특정 이슈 조회
+### GET api/web/issues/{issueId}
+<details>
+<summary>json 예시</summary>
+<div markdown="1">
 
 ```json
 {
@@ -247,9 +253,16 @@
 
 ```
 
-# 이슈 생성 버튼 클릭 시 요청하는 API 💥`추가일: 2021-06-22(화)`💥
-## 담당자, 레이블, 마일스톤 리스트 정보를 제공해줌
-# 📣 GET /api/web/issues/form
+</div>
+</details>
+
+
+## 이슈 생성 버튼 클릭 시 요청하는 API 💥`추가일: 2021-06-22(화)`💥
+### 담당자, 레이블, 마일스톤 리스트 정보를 제공해줌
+### 📣 GET /api/web/issues/form
+<details>
+<summary>json 예시</summary>
+<div markdown="1">
 
 ```json
 
@@ -310,8 +323,15 @@
 
 ```
 
-# 마일스톤 조회
-# GET api/web/milestones
+</div>
+</details>
+
+
+## 마일스톤 조회
+### GET api/web/milestones
+<details>
+<summary>json 예시</summary>
+<div markdown="1">
 
 ```json
 {
@@ -792,8 +812,15 @@
 }
 ```
 
-# 이슈 댓글 조회
-# GET api/web/issues/{issueId}/comments
+</div>
+</details>
+
+
+## 이슈 댓글 조회
+### GET api/web/issues/{issueId}/comments
+<details>
+<summary>json 예시</summary>
+<div markdown="1">
 
 ```json
 {
@@ -832,6 +859,10 @@
 }
 
 ```
+
+</div>
+</details>
+
 
 
 
